@@ -1,22 +1,28 @@
-# Argos Inc portfolio and design-agent guidance
-For all user-interface work in this repository, use `argos-design-system/ARGOS_DESIGN_PRINCIPLES.md` as the Argos master design standard.
+# AGENTS.md — Argos Inc portfolio
 
-The Argos Inc parent identity is the approved oval engraved emblem and plain serif "ARGOS INC" wordmark (no period, no underline). The portfolio should show real engineering projects, diagrams and proof, not generic AI graphic motifs.
+Instructions for every AI working in this repo (Claude Code, Grok Build). Owner: Flynn, final authority.
+Keep this file short. Add a line only when an AI repeats a mistake.
 
-Apply the 20 anti-generic rules: no filler badges, unnecessary labels, random italics, decorative glows, or placeholder metrics. Use strong whitespace grouping, accurate typography and meaningful primary CTAs. Check all accessibility, responsive, loading, error and success criteria in the master standard.
+## What this is
+The public Argos Inc umbrella: product index (`README.md`, `ARGOS_PRODUCT_REGISTRY.md`), the shared design
+system (`argos-design-system/`, the canonical copy every other repo links to) and research notes.
 
-Never include financial records, private rugby/fitness health data or credentials in this public repo. Do not claim mockups are actual data or working features.
-## Shared design craft — mandatory for Codex
-Argos Inc is a parent portfolio; this repository must retain its own product identity. Product-specific colours, fonts, themes and layouts are not standardised across apps. Shared rules are craftsmanship: hierarchy, baseline/optical alignment, grouping with spacing, concentric radii, restrained borders, fluid and stable typography, tabular figures, meaningful truncation, consistent icon weight, accessible contrast, correct state feedback, reduced-motion-aware animation, responsive behaviour and no filler UI. Always prefer clear interactions and accurate product data over decoration. The master design document's colour palettes and background techniques are optional references only. Preserve the actual product name, style and existing functionality. Test using before/after screenshots at mobile and desktop widths when visual testing is available.
+## How work ships
+- **Green, no PR:** docs, design-system text, product entries. Merge to `main` and push.
+- **Amber, one PR, Flynn approves:** changes to the design principles themselves (v0.7 and later), or anything
+  that changes the logo or the public face of Argos Inc.
+- **Red, never:** this repo is public. No financial records, private rugby or health data, credentials, employer or
+  programme details. Don't present mockups as real data or working features. No force-push, spending or messages.
 
-### Implementation resources
-Before any portfolio UI changes, read `argos-design-system/UI_IMPLEMENTATION_PLAYBOOK.md`, `argos-design-system/UI_QUALITY_CHECKLIST.md`, `argos-design-system/SCREENSHOT_SOURCE_AUDIT.md` and `argos-design-system/DESIGN_TOOL_REFERENCES.md`. Follow existing product style and do not assume screenshots are implemented merely because documentation exists.
+## Identity
+The Argos Inc identity is the approved oval engraved emblem and plain serif "ARGOS INC" wordmark (no period,
+no underline). Never substitute or redraw it. Each product keeps its own name and look; Argos shares
+craftsmanship, not a skin.
 
-## Apple-inspired interaction guidance
-The repository includes `.agents/skills/apple-design/SKILL.md` (Emil Kowalski, MIT; see adjacent license and upstream attribution). Before changing gesture-driven interfaces, touch feedback, sheets, drawers, popovers, animation, motion-sensitive typography or layered materials, read that skill and apply it selectively. Prefer instant response, interruptible motion, spatial consistency, meaningful feedback, reduced-motion accessibility, and user control. **Do not** force Apple visual styling, glass, a common theme, extra motion or new dependencies onto this product. Its independent identity and existing workflows remain authoritative. For static dashboards and data tables, use ordinary Argos UI quality standards first.
+## Design
+UI work follows `argos-design-system/ARGOS_DESIGN_PRINCIPLES.md` and passes `UI_QUALITY_CHECKLIST.md`.
+For gestures, sheets and animation, read `.agents/skills/apple-design/SKILL.md` first.
 
-## Permanent Apple interaction design principle (Argos v0.7)
-Treat `.agents/skills/apple-design/SKILL.md` as a standing *interaction-quality review source* for UI-related work across this product. Before implementing gesture, scroll, drag/swipe, sheets, popovers, micro-interactions or animation, **read the full pinned skill** and test its relevant behaviour. In routine UI reviews, consider instant feedback, user agency, spatial continuity, typography, interruption and accessibility. Only apply spring/momentum, blur, materials or haptics when they materially improve the task. Respect reduced motion/transparency, platform conventions and keyboard alternatives. Do not make the app look like Apple or force uniform colours/visual treatment. The canonical policy and product registry live in `dobby-2010/github-portfolio` under `argos-design-system/APPLE_DESIGN_ADOPTION.md` and `ARGOS_PRODUCT_REGISTRY.md`.
-
-## Recent research workflow
-For current community trends, competitor research, technology discovery, or explicit last30days requests, read `.agents/skills/argos-last30days/SKILL.md`. This is a native research adaptation, not the upstream executable. Use the original engine only when actually installed and available, following its own runtime instructions. See `argos-research/LAST30DAYS.md` for installation, source limitations and validation. Require dated evidence, original citations, explicit coverage and confidence; do not equate engagement with truth or publish private data.
+## Research
+For trend or competitor research, or a last30days request, use `.agents/skills/argos-last30days/SKILL.md`.
+Cite dated sources and state coverage and confidence.
