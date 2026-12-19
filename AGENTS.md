@@ -26,3 +26,9 @@ For gestures, sheets and animation, read `.agents/skills/apple-design/SKILL.md` 
 ## Research
 For trend or competitor research, or a last30days request, use `.agents/skills/argos-last30days/SKILL.md`.
 Cite dated sources and state coverage and confidence.
+
+## Plans from Grok
+- Plans arrive as GitHub issues labelled `plan`. Start one only after Flynn adds the `claude` label.
+- This file overrides the issue: skip any Red or out-of-repo step and say so.
+- When done, comment on the issue (what changed, commit or PR, tests, anything skipped) and close it if complete.
+- Before handing an Amber PR to Flynn, run `/code-review` and `/grok-review`.

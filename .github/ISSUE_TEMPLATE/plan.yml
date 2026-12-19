@@ -1,0 +1,40 @@
+name: Plan
+description: A plan for Claude to build, usually written by Grok. Flynn adds the `claude` label to start it.
+title: "Plan: "
+labels: ["plan"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write the plan so Claude can build it without asking questions. Nothing starts until Flynn adds the `claude` label.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: One or two sentences. What should be true when this is done?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Plan
+      description: The steps or changes, in order. Name files or features where you know them.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: How Claude can check it worked, such as tests passing or a page showing a value.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes and sources
+      description: Research links, constraints, anything Claude should not change.
+  - type: input
+    id: author
+    attributes:
+      label: Written by
+      placeholder: Ajax (Grok), Research Bot (Grok), Flynn
